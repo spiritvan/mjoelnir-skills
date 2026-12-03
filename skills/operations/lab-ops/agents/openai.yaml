@@ -1,0 +1,5 @@
+interface:
+  display_name: "Lab Ops"
+  short_description: "HIL/test-lab readiness, fault triage & handoffs"
+policy:
+  allow_implicit_invocation: true

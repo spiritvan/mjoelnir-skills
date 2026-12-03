@@ -1,0 +1,5 @@
+interface:
+  display_name: "Comms Digest"
+  short_description: "Summarize team, inter-team & CEO chats/emails"
+policy:
+  allow_implicit_invocation: true

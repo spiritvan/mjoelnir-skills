@@ -1,0 +1,5 @@
+interface:
+  display_name: "OEM Brief"
+  short_description: "OEM account tracker & customer meeting prep"
+policy:
+  allow_implicit_invocation: true

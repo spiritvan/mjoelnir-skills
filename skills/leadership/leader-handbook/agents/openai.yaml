@@ -1,0 +1,5 @@
+interface:
+  display_name: "Leader Handbook"
+  short_description: "Engineering & lab leadership playbook (15 devs)"
+policy:
+  allow_implicit_invocation: true

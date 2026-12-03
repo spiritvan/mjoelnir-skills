@@ -1,0 +1,5 @@
+interface:
+  display_name: "Issue Router"
+  short_description: "Pinpoint ownership & advise cross-team issues"
+policy:
+  allow_implicit_invocation: true

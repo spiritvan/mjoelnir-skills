@@ -1,0 +1,22 @@
+{
+  "name": "mjoelnir",
+  "owner": {
+    "name": "spiritvan"
+  },
+  "description": "Engineering & lab leadership skills for team leads: comms digests, Jira KPIs, local MCP scaffolding, UML exploration, people coaching, issue routing, and lab operations.",
+  "plugins": [
+    {
+      "name": "mjoelnir-skills",
+      "source": "./",
+      "description": "Sharp leadership and lab-operations toolkit for engineering team leads.",
+      "category": "productivity",
+      "keywords": [
+        "leadership",
+        "lab-ops",
+        "jira",
+        "mcp",
+        "uml"
+      ]
+    }
+  ]
+}

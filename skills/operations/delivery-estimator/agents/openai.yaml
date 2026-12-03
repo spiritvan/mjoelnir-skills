@@ -1,0 +1,5 @@
+interface:
+  display_name: "Delivery Estimator"
+  short_description: "Estimate tickets & dates to protect OEM commitments"
+policy:
+  allow_implicit_invocation: true

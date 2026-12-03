@@ -1,0 +1,5 @@
+interface:
+  display_name: "Idea Vault"
+  short_description: "Capture deduplicated ideas, assets & skill candidates"
+policy:
+  allow_implicit_invocation: false
