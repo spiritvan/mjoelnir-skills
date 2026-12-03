@@ -1,0 +1,5 @@
+interface:
+  display_name: "MCP Forge"
+  short_description: "Scaffold & configure extensible local MCP servers"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Mjoelnir Setup"
+  short_description: "Initialize local leadership & lab vault"
+policy:
+  allow_implicit_invocation: false

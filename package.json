@@ -1,0 +1,16 @@
+{
+  "name": "mjoelnir-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent skills for engineering team leaders and lab operational leaders",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spiritvan/mjoelnir-skills.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "check": "node scripts/check-skills.mjs",
+    "test": "python3 -m unittest discover -s tests -v"
+  }
+}

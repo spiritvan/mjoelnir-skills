@@ -1,0 +1,5 @@
+interface:
+  display_name: "People Compass"
+  short_description: "Local 1:1, talent, work & evaluation tracker"
+policy:
+  allow_implicit_invocation: false

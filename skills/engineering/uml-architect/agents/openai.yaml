@@ -1,0 +1,5 @@
+interface:
+  display_name: "UML Architect"
+  short_description: "Explore codebases & generate top-down PlantUML diagrams"
+policy:
+  allow_implicit_invocation: true

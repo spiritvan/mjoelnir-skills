@@ -1,0 +1,5 @@
+interface:
+  display_name: "Jira Pulse"
+  short_description: "Jira progress, flow KPIs & bottleneck analysis"
+policy:
+  allow_implicit_invocation: true

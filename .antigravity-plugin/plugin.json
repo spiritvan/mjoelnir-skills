@@ -1,0 +1,21 @@
+{
+  "name": "mjoelnir-skills",
+  "version": "0.1.0",
+  "description": "Engineering & lab leadership toolkit for team leads: comms digests, Jira KPIs, local MCP forging, UML exploration, OEM meeting prep, people coaching, issue routing, and HIL/lab ops.",
+  "author": "spiritvan",
+  "repository": "https://github.com/spiritvan/mjoelnir-skills",
+  "skills": [
+    "./skills/leadership/mjoelnir-setup",
+    "./skills/leadership/leader-handbook",
+    "./skills/leadership/comms-digest",
+    "./skills/leadership/oem-brief",
+    "./skills/leadership/idea-vault",
+    "./skills/leadership/people-compass",
+    "./skills/operations/jira-pulse",
+    "./skills/operations/lab-ops",
+    "./skills/operations/issue-router",
+    "./skills/operations/delivery-estimator",
+    "./skills/engineering/uml-architect",
+    "./skills/engineering/mcp-forge"
+  ]
+}
