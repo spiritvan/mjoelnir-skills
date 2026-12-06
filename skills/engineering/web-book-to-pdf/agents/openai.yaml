@@ -1,0 +1,5 @@
+interface:
+  display_name: "Web Book to PDF"
+  short_description: "Recursively fetch web books in order & export verbatim PDF"
+policy:
+  allow_implicit_invocation: true
