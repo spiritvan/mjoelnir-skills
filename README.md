@@ -57,7 +57,7 @@ npx skills@latest add spiritvan/mjoelnir-skills -a antigravity
 
 ---
 
-## Included Skills (13)
+## Included Skills (14)
 
 ### Leadership (`skills/leadership/`)
 
@@ -86,6 +86,7 @@ npx skills@latest add spiritvan/mjoelnir-skills -a antigravity
 | **`uml-architect`** | Explore an unfamiliar codebase and generate top-down PlantUML architecture, module, and functional detail design diagrams plus a compressed `exploration/context.md` for downstream skills (e.g., `delivery-estimator`). | Explicit or model-suggested |
 | **`mcp-forge`** | Scaffold, configure, test, and extend local MCP servers (Python FastMCP or TypeScript) to connect AI agents to Jira, Confluence, Git, Teams/Outlook, or internal lab/fault APIs. | Explicit (`/mcp-forge`) |
 | **`web-book-to-pdf`** | Fetch a web-based book or documentation site from a starting URL, recursively explore its full content tree in exact reading order, and export the verbatim content into a local PDF book. | Explicit or model-suggested |
+| **`qnx-sdp-8`** | Knowledge base from *QNX Software Development Platform 8.0* (8 guides): microkernel architecture, IPC, resource managers, BSP/boot optimization, Screen graphics, security policies, utilities/libraries, and QNX 8.0 migration. | Explicit or model-suggested |
 
 ---
 

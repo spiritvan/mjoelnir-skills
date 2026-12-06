@@ -78,7 +78,7 @@ class TestManifestsAndStructure(unittest.TestCase):
         discovered = {
             "./" + d.relative_to(ROOT).as_posix() for d in discover_skill_dirs()
         }
-        self.assertEqual(len(discovered), 13)
+        self.assertEqual(len(discovered), 14)
 
         for rel in [".claude-plugin/plugin.json", ".antigravity-plugin/plugin.json"]:
             manifest = json.loads((ROOT / rel).read_text(encoding="utf-8"))
