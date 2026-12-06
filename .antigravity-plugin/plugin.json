@@ -17,6 +17,7 @@
     "./skills/operations/delivery-estimator",
     "./skills/engineering/uml-architect",
     "./skills/engineering/mcp-forge",
-    "./skills/engineering/web-book-to-pdf"
+    "./skills/engineering/web-book-to-pdf",
+    "./skills/engineering/qnx-sdp-8"
   ]
 }

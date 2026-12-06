@@ -1,0 +1,5 @@
+interface:
+  display_name: "QNX SDP 8.0"
+  short_description: "QNX SDP 8.0 microkernel, IPC, resmgr, BSP, Screen, secpol & migration guide"
+policy:
+  allow_implicit_invocation: true
